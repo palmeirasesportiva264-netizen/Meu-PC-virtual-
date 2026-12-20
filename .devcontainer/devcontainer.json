@@ -1,0 +1,4 @@
+{
+  "name": "Meu PC Virtual",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu"
+}
